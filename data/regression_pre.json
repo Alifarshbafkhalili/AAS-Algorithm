@@ -1,0 +1,398 @@
+{
+ "AAS-Pro": {
+  "normal": [
+   {
+    "nev_total": 18006.624545,
+    "task_success_rate": 0.959925,
+    "host_health_final": 99.458331,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 16511.406189,
+    "task_success_rate": 0.94822,
+    "host_health_final": 99.606229,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": 13197.950576,
+    "task_success_rate": 0.822798,
+    "host_health_final": 98.37681,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 15005.151932,
+    "task_success_rate": 0.856421,
+    "host_health_final": 98.937256,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": 20821.688847,
+    "task_success_rate": 0.956291,
+    "host_health_final": 88.807713,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 16950.246557,
+    "task_success_rate": 0.946996,
+    "host_health_final": 89.600101,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": 14335.772656,
+    "task_success_rate": 0.944882,
+    "host_health_final": 77.136492,
+    "alive_final": 45,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 13310.140313,
+    "task_success_rate": 0.93073,
+    "host_health_final": 82.348087,
+    "alive_final": 47,
+    "ticks_run": 200
+   }
+  ]
+ },
+ "AAS-Pro-v1-true": {
+  "normal": [
+   {
+    "nev_total": 18006.624545,
+    "task_success_rate": 0.959925,
+    "host_health_final": 99.458331,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 16511.406189,
+    "task_success_rate": 0.94822,
+    "host_health_final": 99.606229,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": 13197.950576,
+    "task_success_rate": 0.822798,
+    "host_health_final": 98.37681,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 15005.151932,
+    "task_success_rate": 0.856421,
+    "host_health_final": 98.937256,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": 18286.12289,
+    "task_success_rate": 0.951592,
+    "host_health_final": 86.075727,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 19408.643264,
+    "task_success_rate": 0.956329,
+    "host_health_final": 88.640264,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": 14583.325994,
+    "task_success_rate": 0.945118,
+    "host_health_final": 77.136492,
+    "alive_final": 45,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 13310.140313,
+    "task_success_rate": 0.93073,
+    "host_health_final": 82.348087,
+    "alive_final": 47,
+    "ticks_run": 200
+   }
+  ]
+ },
+ "Greedy": {
+  "normal": [
+   {
+    "nev_total": 16514.746541,
+    "task_success_rate": 0.947197,
+    "host_health_final": 97.219165,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 20542.145314,
+    "task_success_rate": 0.969832,
+    "host_health_final": 97.852899,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": 16268.886626,
+    "task_success_rate": 0.842105,
+    "host_health_final": 92.101206,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 16596.650286,
+    "task_success_rate": 0.860577,
+    "host_health_final": 94.547039,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": 415.526741,
+    "task_success_rate": 0.782407,
+    "host_health_final": 85.268571,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 1797.493803,
+    "task_success_rate": 0.901907,
+    "host_health_final": 82.766772,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": 17763.7383,
+    "task_success_rate": 0.961471,
+    "host_health_final": 83.919477,
+    "alive_final": 45,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 16229.480421,
+    "task_success_rate": 0.940722,
+    "host_health_final": 73.160638,
+    "alive_final": 47,
+    "ticks_run": 200
+   }
+  ]
+ },
+ "Random": {
+  "normal": [
+   {
+    "nev_total": -4019.749539,
+    "task_success_rate": 0.760274,
+    "host_health_final": 99.889575,
+    "alive_final": 17,
+    "ticks_run": 124
+   },
+   {
+    "nev_total": -5120.096543,
+    "task_success_rate": 0.739316,
+    "host_health_final": 99.891731,
+    "alive_final": 15,
+    "ticks_run": 180
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": -2075.4023,
+    "task_success_rate": 0.73545,
+    "host_health_final": 99.833256,
+    "alive_final": 7,
+    "ticks_run": 166
+   },
+   {
+    "nev_total": -1925.677883,
+    "task_success_rate": 0.720524,
+    "host_health_final": 99.455469,
+    "alive_final": 3,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": -3089.82923,
+    "task_success_rate": 0.747664,
+    "host_health_final": 99.524839,
+    "alive_final": 10,
+    "ticks_run": 172
+   },
+   {
+    "nev_total": -3260.193728,
+    "task_success_rate": 0.766187,
+    "host_health_final": 99.331381,
+    "alive_final": 10,
+    "ticks_run": 200
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": -4122.83705,
+    "task_success_rate": 0.72973,
+    "host_health_final": 99.842493,
+    "alive_final": 13,
+    "ticks_run": 138
+   },
+   {
+    "nev_total": -3907.036468,
+    "task_success_rate": 0.746341,
+    "host_health_final": 88.741993,
+    "alive_final": 11,
+    "ticks_run": 155
+   }
+  ]
+ },
+ "ACO": {
+  "normal": [
+   {
+    "nev_total": 8072.709559,
+    "task_success_rate": 0.962452,
+    "host_health_final": 100.0,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 7222.658035,
+    "task_success_rate": 0.961947,
+    "host_health_final": 100.0,
+    "alive_final": 48,
+    "ticks_run": 200
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": 8794.19335,
+    "task_success_rate": 0.821534,
+    "host_health_final": 100.0,
+    "alive_final": 49,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 9904.540828,
+    "task_success_rate": 0.806944,
+    "host_health_final": 100.0,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": 1043.320547,
+    "task_success_rate": 0.887828,
+    "host_health_final": 100.0,
+    "alive_final": 44,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 1249.577832,
+    "task_success_rate": 0.921384,
+    "host_health_final": 100.0,
+    "alive_final": 42,
+    "ticks_run": 200
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": 6510.284642,
+    "task_success_rate": 0.959032,
+    "host_health_final": 87.13759,
+    "alive_final": 47,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 6692.464591,
+    "task_success_rate": 0.962276,
+    "host_health_final": 80.319341,
+    "alive_final": 46,
+    "ticks_run": 200
+   }
+  ]
+ },
+ "PSO": {
+  "normal": [
+   {
+    "nev_total": 17148.342403,
+    "task_success_rate": 0.949702,
+    "host_health_final": 69.00192,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 19039.7508,
+    "task_success_rate": 0.957317,
+    "host_health_final": 68.305712,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "scarcity": [
+   {
+    "nev_total": 13418.741717,
+    "task_success_rate": 0.82914,
+    "host_health_final": 63.634246,
+    "alive_final": 50,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 14637.015506,
+    "task_success_rate": 0.834004,
+    "host_health_final": 57.641979,
+    "alive_final": 50,
+    "ticks_run": 200
+   }
+  ],
+  "high_threat": [
+   {
+    "nev_total": 3057.480724,
+    "task_success_rate": 0.99729,
+    "host_health_final": 0.0,
+    "alive_final": 50,
+    "ticks_run": 39
+   },
+   {
+    "nev_total": 3454.809672,
+    "task_success_rate": 1.0,
+    "host_health_final": 0.0,
+    "alive_final": 50,
+    "ticks_run": 40
+   }
+  ],
+  "malicious": [
+   {
+    "nev_total": 15696.19998,
+    "task_success_rate": 0.932872,
+    "host_health_final": 56.658399,
+    "alive_final": 45,
+    "ticks_run": 200
+   },
+   {
+    "nev_total": 15205.180629,
+    "task_success_rate": 0.933613,
+    "host_health_final": 48.902605,
+    "alive_final": 46,
+    "ticks_run": 200
+   }
+  ]
+ }
+}

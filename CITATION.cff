@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: >-
+  If you use this software in your research, please cite it as below
+  (required by the AAS-Pro Basic Edition License, clause 7).
+title: 'AAS-Pro Basic Edition: an Acacia-Ant Inspired Adaptive Survival Algorithm for multi-agent coordination'
+authors:
+  - family-names: Farshbaf Khalili
+    given-names: Ali
+    email: alifarshbafkhalili@gmail.com
+    affiliation: Farab'ad Goshtaran-e Atlas Accelerator (Atlas Trans-Dimensional Expansion Accelerator)
+type: software
+version: Basic
+date-released: '2026-12-27'
+license: LicenseRef-AASProBasicEdition
+repository-code: 'https://github.com/USERNAME/AAS-Pro'
+contact:
+  - family-names: Farshbaf Khalili
+    given-names: Ali
+    email: alifarshbafkhalili@gmail.com
+keywords:
+  - multi-agent systems
+  - swarm intelligence
+  - adaptive algorithms
+  - stimulus-threshold decision making
+  - trust and reputation
+  - agent coordination
+  - survival rules
+abstract: >-
+  AAS-Pro is a multi-agent coordination algorithm using stimulus-threshold
+  collective decision-making over seven actions (WORK, EXPLORE, HELP,
+  DEFEND, REST, LEARN, COOPERATE), with an accountability ledger, trust
+  and survival rules, and contribution-proportional task settlement.
+  This Basic Edition ships the algorithm together with the colony
+  simulator it was validated on in a single dependency-free Python file,
+  a 17-test suite, and a bit-exact legacy-path regression fixture.
